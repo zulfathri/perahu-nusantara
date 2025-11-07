@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Draft Struktur Database Katalog Perahu</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-gray-50 font-inter">
+
+    <div class="container mx-auto p-8">
+        <h1 class="text-3xl font-bold text-gray-800 mb-2">Struktur Database Katalog Perahu (Master Spreadsheet)</h1>
+        <p class="text-gray-600 mb-6">Draft struktur data berdasarkan Lembar Pendataan</p>
+
+        <div class="overflow-x-auto bg-white rounded-lg shadow">
+            <table class="min-w-full divide-y divide-gray-200">
+                <thead class="bg-gray-100">
+                    <tr>
+                        <th class="px-6 py-3 text-left text-xs font-bold text-gray-600 uppercase tracking-wider">Kategori</th>
+                        <th class="px-6 py-3 text-left text-xs font-bold text-gray-600 uppercase tracking-wider">Nama Kolom (Field Name)</th>
+                        <th class="px-6 py-3 text-left text-xs font-bold text-gray-600 uppercase tracking-wider">Tipe Data</th>
+                        <th class="px-6 py-3 text-left text-xs font-bold text-gray-600 uppercase tracking-wider">Contoh / Catatan</th>
+                        <th class="px-6 py-3 text-left text-xs font-bold text-gray-600 uppercase tracking-wider">Pemetaan Dublin Core (DC)</th>
+                    </tr>
+                </thead>
+                <tbody class="divide-y divide-gray-200">
+
+                    <!-- A. Identitas Utama -->
+                    <tr>
+                        <td colspan="5" class="px-6 py-4 bg-gray-200 text-sm font-bold text-gray-700">A. Identitas Utama</td>
+                    </tr>
+                    <tr>
+                        <td>Identitas</td>
+                        <td>No_Kab_Kota</td>
+                        <td>Teks</td>
+                        <td>Contoh: 2901</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Identitas</td>
+                        <td>Kecamatan</td>
+                        <td>Teks</td>
+                        <td>Contoh: Tambak Luas</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Identitas</td>
+                        <td>Desa_Kel</td>
+                        <td>Teks</td>
+                        <td>Contoh: Kemala Sari</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Identitas</td>
+                        <td>No_Spesimen</td>
+                        <td>Teks</td>
+                        <td>Contoh: 0001 (ID Unik)</td>
+                        <td>Identifier</td>
+                    </tr>
+                    <tr>
+                        <td>Identitas</td>
+                        <td>Nama_Pendata</td>
+                        <td>Teks</td>
+                        <td>Nama peneliti lapangan</td>
+                        <td>Contributor</td>
+                    </tr>
+                    <tr>
+                        <td>Identitas</td>
+                        <td>Hari_Tanggal</td>
+                        <td>Tanggal</td>
+                        <td>Contoh: 19/08/2025</td>
+                        <td>Date</td>
+                    </tr>
+                    <tr>
+                        <td>Identitas</td>
+                        <td>Nama_Perahu</td>
+                        <td>Teks</td>
+                        <td>Contoh: La Batjo</td>
+                        <td>Title</td>
+                    </tr>
+                    <tr>
+                        <td>Identitas</td>
+                        <td>No_Reg_Perahu</td>
+                        <td>Teks</td>
+                        <td>Contoh: 003.Lla</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Identitas</td>
+                        <td>Nama_Pemilik</td>
+                        <td>Teks</td>
+                        <td>Nama pemilik perahu</td>
+                        <td>Contributor</td>
+                    </tr>
+                    <tr>
+                        <td>Identitas</td>
+                        <td>Nama_Lokal_Jenis_Perahu</td>
+                        <td>Teks</td>
+                        <td>Contoh: Bintang Timur</td>
+                        <td>Title</td>
+                    </tr>
+                    <tr>
+                        <td>Identitas</td>
+                        <td>Fungsi_PenangkapIkan</td>
+                        <td>Boolean (Ya/Tidak)</td>
+                        <td>'Ya' jika dicentang</td>
+                        <td>Type</td>
+                    </tr>
+                    <tr>
+                        <td>Identitas</td>
+                        <td>Fungsi_PengangkutIkan</td>
+                        <td>Boolean (Ya/Tidak)</td>
+                        <td>'Ya' jika dicentang</td>
+                        <td>Type</td>
+                    </tr>
+                    <tr>
+                        <td>Identitas</td>
+                        <td>Fungsi_PerahuBantu</td>
+                        <td>Boolean (Ya/Tidak)</td>
+                        <td>'Ya' jika dicentang</td>
+                        <td>Type</td>
+                    </tr>
+                    <tr>
+                        <td>Identitas</td>
+                        <td>Fungsi_Transportasi</td>
+                        <td>Boolean (Ya/Tidak)</td>
+                        <td>'Ya' jika dicentang</td>
+                        <td>Type</td>
+                    </tr>
+                    <tr>
+                        <td>Identitas</td>
+                        <td>Fungsi_Rekreasi</td>
+                        <td>Boolean (Ya/Tidak)</td>
+                        <td>'Ya' jika dicentang</td>
+                        <td>Type</td>
+                    </tr>
+                    <tr>
+                        <td>Identitas</td>
+                        <td>Fungsi_Lainnya_Teks</td>
+                        <td>Teks</td>
+                        <td>Penjelasan jika 'Lainnya' dicentang</td>
+                        <td>Type</td>
+                    </tr>
+
+                    <!-- B. Data Teknis (Konstruksi, Ukuran, Penggerak) -->
+                    <tr>
+                        <td colspan="5" class="px-6 py-4 bg-gray-200 text-sm font-bold text-gray-700">B. Data Teknis (Konstruksi, Ukuran, Penggerak)</td>
+                    </tr>
+                    <tr>
+                        <td>Teknis-Konstruksi</td>
+                        <td>Lambung_Tunggal</td>
+                        <td>Boolean (Ya/Tidak)</td>
+                        <td>'Ya' jika dicentang</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Teknis-Konstruksi</td>
+                        <td>Lambung_Katamaran</td>
+                        <td>Boolean (Ya/Tidak)</td>
+                        <td>'Ya' jika dicentang</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Teknis-Konstruksi</td>
+                        <td>Lambung_Bercadik</td>
+                        <td>Boolean (Ya/Tidak)</td>
+                        <td>'Ya' jika dicentang</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Teknis-Konstruksi</td>
+                        <td>Lambung_BercadikTunggal</td>
+                        <td>Boolean (Ya/Tidak)</td>
+                        <td>'Ya' jika dicentang</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Teknis-Konstruksi</td>
+                        <td>Bangunan_DenganBangunanAtas</td>
+                        <td>Boolean (Ya/Tidak)</td>
+                        <td>'Ya' jika dicentang</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Teknis-Konstruksi</td>
+                        <td>Bangunan_TanpaBangunanAtas</td>
+                        <td>Boolean (Ya/Tidak)</td>
+                        <td>'Ya' jika dicentang</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Teknis-Konstruksi</td>
+                        <td>Lunas_Balok</td>
+                        <td>Boolean (Ya/Tidak)</td>
+                        <td>'Ya' jika dicentang</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Teknis-Konstruksi</td>
+                        <td>Lunas_Mahera</td>
+                        <td>Boolean (Ya/Tidak)</td>
+                        <td>'Ya' jika dicentang</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Teknis-Konstruksi</td>
+                        <td>Lunas_Papan</td>
+                        <td>Boolean (Ya/Tidak)</td>
+                        <td>'Ya' jika dicentang</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Teknis-Konstruksi</td>
+                        <td>Bahan_Kayu</td>
+                        <td>Boolean (Ya/Tidak)</td>
+                        <td>'Ya' jika dicentang</td>
+                        <td>Format (Medium)</td>
+                    </tr>
+                    <tr>
+                        <td>Teknis-Konstruksi</td>
+                        <td>Bahan_KayuLapis</td>
+                        <td>Boolean (Ya/Tidak)</td>
+                        <td>'Ya' jika dicentang</td>
+                        <td>Format (Medium)</td>
+                    </tr>
+                    <tr>
+                        <td>Teknis-Konstruksi</td>
+                        <td>Bahan_Fiberglass</td>
+                        <td>Boolean (Ya/Tidak)</td>
+                        <td>'Ya' jika dicentang</td>
+                        <td>Format (Medium)</td>
+                    </tr>
+                    <tr>
+                        <td>Teknis-Konstruksi</td>
+                        <td>Bahan_Lainnya_Teks</td>
+                        <td>Teks</td>
+                        <td>Penjelasan jika 'Lainnya' dicentang</td>
+                        <td>Format (Medium)</td>
+                    </tr>
+                    <tr>
+                        <td>Teknis-Konstruksi</td>
+                        <td>BentukLambung_KoefBlok</td>
+                        <td>Teks</td>
+                        <td>Contoh: '0.8' atau '0.5' (sesuai gambar)</td>
+                        <td>Format</td>
+                    </tr>
+                    <tr>
+                        <td>Teknis-Konstruksi</td>
+                        <td>Bentuk_Bercadik</td>
+                        <td>Teks</td>
+                        <td>Simpan kode/nama gambar yg dipilih</td>
+                        <td>Format</td>
+                    </tr>
+                    <tr>
+                        <td>Teknis-Ukuran</td>
+                        <td>Dimensi_L_meter</td>
+                        <td>Angka (Number)</td>
+                        <td>Contoh: 7</td>
+                        <td>Format (Ukuran)</td>
+                    </tr>
+                    <tr>
+                        <td>Teknis-Ukuran</td>
+                        <td>Dimensi_B_meter</td>
+                        <td>Angka (Number)</td>
+                        <td>Contoh: 0.7</td>
+                        <td>Format (Ukuran)</td>
+                    </tr>
+                    <tr>
+                        <td>Teknis-Ukuran</td>
+                        <td>Dimensi_D_meter</td>
+                        <td>Angka (Number)</td>
+                        <td>Contoh: 0.9</td>
+                        <td>Format (Ukuran)</td>
+                    </tr>
+                    <tr>
+                        <td>Teknis-Ukuran</td>
+                        <td>Dimensi_GT</td>
+                        <td>Angka (Number)</td>
+                        <td>Contoh: 3</td>
+                        <td>Format (Ukuran)</td>
+                    </tr>
+                    <tr>
+                        <td>Teknis-Penggerak</td>
+                        <td>Penggerak_MesinDalam_PK</td>
+                        <td>Angka (Number)</td>
+                        <td>Isi nilai PK jika 'Mesin dalam' dicentang</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Teknis-Penggerak</td>
+                        <td>Penggerak_MesinLuar_PK</td>
+                        <td>Angka (Number)</td>
+                        <td>Isi nilai PK jika 'Mesin luar' dicentang</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Teknis-Penggerak</td>
+                        <td>Penggerak_LayarSegiGa</td>
+                        <td>Boolean (Ya/Tidak)</td>
+                        <td>'Ya' jika dicentang</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Teknis-Penggerak</td>
+                        <td>Penggerak_LayarSegiempat</td>
+                        <td>Boolean (Ya/Tidak)</td>
+                        <td>'Ya' jika dicentang</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Teknis-Penggerak</td>
+                        <td>Penggerak_JumlahLayar</td>
+                        <td>Angka (Number)</td>
+                        <td>Isi jumlah jika 'Layar' dicentang</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Teknis-Penggerak</td>
+                        <td>Penggerak_Dayung</td>
+                        <td>Boolean (Ya/Tidak)</td>
+                        <td>'Ya' jika dicentang</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Teknis-Penggerak</td>
+                        <td>AlatMekanis_Genset</td>
+                        <td>Boolean (Ya/Tidak)</td>
+                        <td>'Ya' jika dicentang</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Teknis-Penggerak</td>
+                        <td>AlatMekanis_MesinKatrol</td>
+                        <td>Boolean (Ya/Tidak)</td>
+                        <td>'Ya' jika dicentang</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Teknis-Penggerak</td>
+                        <td>AlatMekanis_Kompresor</td>
+                        <td>Boolean (Ya/Tidak)</td>
+                        <td>'Ya' jika dicentang</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Teknis-Penggerak</td>
+                        <td>AlatMekanis_Lainnya_Teks</td>
+                        <td>Teks</td>
+                        <td>Penjelasan jika 'Lainnya' dicentang</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Teknis-Penggerak</td>
+                        <td>Kemudi_Tengah</td>
+                        <td>Boolean (Ya/Tidak)</td>
+                        <td>'Ya' jika dicentang</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Teknis-Penggerak</td>
+                        <td>Kemudi_Samping</td>
+                        <td>Boolean (Ya/Tidak)</td>
+                        <td>'Ya' jika dicentang</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Teknis-Penggerak</td>
+                        <td>Kemudi_Bahan_Kayu</td>
+                        <td>Boolean (Ya/Tidak)</td>
+                        <td>'Ya' jika dicentang</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Teknis-Penggerak</td>
+                        <td>Kemudi_Bahan_Logam</td>
+                        <td>Boolean (Ya/Tidak)</td>
+                        <td>'Ya' jika dicentang</td>
+                        <td></td>
+                    </tr>
+
+                    <!-- C. Data Teknis (Fasilitas Operasional) -->
+                    <tr>
+                        <td colspan="5" class="px-6 py-4 bg-gray-200 text-sm font-bold text-gray-700">C. Data Teknis (Fasilitas Operasional)</td>
+                    </tr>
+                    <tr>
+                        <td>Teknis-Operasional</td>
+                        <td>AlatTangkap_JaringInsang</td>
+                        <td>Boolean (Ya/Tidak)</td>
+                        <td>'Ya' jika dicentang</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Teknis-Operasional</td>
+                        <td>AlatTangkap_PancingUlur</td>
+                        <td>Boolean (Ya/Tidak)</td>
+                        <td>'Ya' jika dicentang</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Teknis-Operasional</td>
+                        <td>AlatTangkap_PancingJoran</td>
+                        <td>Boolean (Ya/Tidak)</td>
+                        <td>'Ya' jika dicentang</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Teknis-Operasional</td>
+                        <td>AlatTangkap_Rawai</td>
+                        <td>Boolean (Ya/Tidak)</td>
+                        <td>'Ya' jika dicentang</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Teknis-Operasional</td>
+                        <td>AlatTangkap_PancingTonda</td>
+                        <td>Boolean (Ya/Tidak)</td>
+                        <td>'Ya' jika dicentang</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Teknis-Operasional</td>
+                        <td>AlatTangkap_PukatHela</td>
+                        <td>Boolean (Ya/Tidak)</td>
+                        <td>'Ya' jika dicentang</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Teknis-Operasional</td>
+                        <td>AlatTangkap_PukatPantai</td>
+                        <td>Boolean (Ya/Tidak)</td>
+                        <td>'Ya' jika dicentang</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Teknis-Operasional</td>
+                        <td>AlatTangkap_PukatCincin</td>
+                        <td>Boolean (Ya/Tidak)</td>
+                        <td>'Ya' jika dicentang</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Teknis-Operasional</td>
+                        <td>JumlahKru_Orang</td>
+                        <td>Angka (Number)</td>
+                        <td>Contoh: 2</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Teknis-Operasional</td>
+                        <td>KapasitasPenumpang_Orang</td>
+                        <td>Angka (Number)</td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Teknis-Operasional</td>
+                        <td>KapasitasPenyimpanan_m3_ton</td>
+                        <td>Teks</td>
+                        <td>Contoh: '0.152 m3' atau '1 ton'</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Teknis-Operasional</td>
+                        <td>KapasitasKargo_ton</td>
+                        <td>Angka (Number)</td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+
+                    <!-- D. Data Etnografi & Visual -->
+                    <tr>
+                        <td colspan="5" class="px-6 py-4 bg-gray-200 text-sm font-bold text-gray-700">D. Data Etnografi & Visual</td>
+                    </tr>
+                    <tr>
+                        <td>Etnografi</td>
+                        <td>CatatanLainnya_Teks</td>
+                        <td>Teks (Panjang / Text Area)</td>
+                        <td>Untuk field 'F. CATATAN LAINNYA'</td>
+                        <td>Description</td>
+                    </tr>
+                    <tr>
+                        <td>Etnografi</td>
+                        <td>Etnografi_SejarahMakna</td>
+                        <td>Teks (Panjang / Text Area)</td>
+                        <td>Hasil wawancara 'Sejarah dan makna...'</td>
+                        <td>Description</td>
+                    </tr>
+                    <tr>
+                        <td>Etnografi</td>
+                        <td>Etnografi_Keunikan</td>
+                        <td>Teks (Panjang / Text Area)</td>
+                        <td>Hasil wawancara 'Keunikan dan keistimewaan...'</td>
+                        <td>Description</td>
+                    </tr>
+                    <tr>
+                        <td>Etnografi</td>
+                        <td>Etnografi_FungsiSosialBudaya</td>
+                        <td>Teks (Panjang / Text Area)</td>
+                        <td>Hasil wawancara 'Fungsi dan penggunaan lain...'</td>
+                        <td>Description</td>
+                    </tr>
+                    <tr>
+                        <td>Etnografi</td>
+                        <td>Etnografi_AspekPentingLain</td>
+                        <td>Teks (Panjang / Text Area)</td>
+                        <td>Hasil wawancara 'Aspek-aspek lain...'</td>
+                        <td>Description</td>
+                    </tr>
+                    <tr>
+                        <td>Visual</td>
+                        <td>Visual_Foto_Paths</td>
+                        <td>Teks (URL/Path)</td>
+                        <td>Simpan URL/path ke file. Jika banyak, pisahkan dengan koma.</td>
+                        <td>Identifier</td>
+                    </tr>
+                    <tr>
+                        <td>Visual</td>
+                        <td>Visual_Sketsa_Path</td>
+                        <td>Teks (URL/Path)</td>
+                        <td>Simpan URL/path ke file sketsa.</td>
+                        <td>Identifier</td>
+                    </tr>
+                    <tr>
+                        <td>Visual</td>
+                        <td>Visual_DesainResmi_Path</td>
+                        <td>Teks (URL/Path)</td>
+                        <td>Simpan URL/path ke file desain resmi.</td>
+                        <td>Identifier</td>
+                    </tr>
+
+                    <!-- E. Data Spasial & Metadata -->
+                    <tr>
+                        <td colspan="5" class="px-6 py-4 bg-gray-200 text-sm font-bold text-gray-700">E. Data Spasial & Metadata</td>
+                    </tr>
+                    <tr>
+                        <td>Spasial</td>
+                        <td>Lokasi_Koordinat_GPS</td>
+                        <td>Teks</td>
+                        <td>Contoh: '-5.12345, 119.56789' (Lat, Long)</td>
+                        <td>Coverage</td>
+                    </tr>
+                    <tr>
+                        <td>Metadata</td>
+                        <td>NamaPembuat_Narasumber</td>
+                        <td>Teks</td>
+                        <td>Nama pengrajin atau narasumber utama</td>
+                        <td>Creator / Contributor</td>
+                    </tr>
+
+                </tbody>
+            </table>
+        </div>
+
+    </div>
+
+</body>
+</html>
